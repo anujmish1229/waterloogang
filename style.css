@@ -1,4 +1,29 @@
-* {
+@import url('https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+ * {
     color: black;
     text-decoration: none;
+    font-family:  "PT Serif", serif;
+    list-style-type: none;
+    transition: color 0.3s ease-in-out;
 }
+
+ div {
+    width: 100%;
+    padding-right: 0.75rem; /* 12px */
+    padding-left: 0.75rem;  /* 12px */
+    margin-right: auto;
+    margin-left: auto;
+ }
+
+ body {
+    background-color: white;
+    transition: background-color 0.4s ease-in-out;
+ }
+
+ body:has(a:hover) {
+    background-color: grey;
+ }
+
+ a:hover {
+    color: gold;
+ }
